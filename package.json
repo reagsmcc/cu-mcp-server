@@ -1,0 +1,9 @@
+{
+  "name": "cu-financial-mcp-server",
+  "version": "1.0.0",
+  "description": "Credit Union Financial MCP Server for Talkdesk AI Agent Platform",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18.0.0" },
+  "license": "MIT"
+}
